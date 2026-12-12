@@ -30,8 +30,9 @@ export default function Home() {
 
       <div className="space-y-8 text-left text-neutral-200">
         <p>
-          I&apos;m starting a PhD at McMaster this fall, researching compilers
-          and programming languages with a focus on implicit parallelism.
+          I&apos;m pursuing a PhD at McMaster, researching programming languages
+          and compilers, with a focus on implicit parallelism, concurrency, and
+          lock-free algorithms.
           Outside of school, I&apos;ve spent the last few years as a software
           developer, freelancing, contributing to open source, and building my
           own products.
@@ -59,18 +60,29 @@ export default function Home() {
         </p>
 
         <p>
-          Outside of that, I&apos;m an avid reader. Wheel of Time and the
-          Stormlight Archive are at the top of my list, with Thrawn, Dune, and
-          The Great Library close behind. I also build LEGO sets (mostly Star
-          Wars) and play Minecraft, Deadlock, and D&amp;D with friends.
+          Outside of that, I&apos;m an avid reader. Wheel of Time, the Stormlight
+          Archive, and The Hierarchy series are at the top of my list, with
+          Thrawn, Dune, and The Great Library close behind. I also build LEGO
+          sets (mostly Star Wars) and play Deadlock, Minecraft, and D&amp;D with
+          friends.
         </p>
       </div>
 
       <Divider />
 
-      <div className="text-left">
+      <section
+        id="projects"
+        aria-labelledby="projects-heading"
+        className="scroll-mt-20 text-left"
+      >
+        <h2
+          id="projects-heading"
+          className="mb-2 font-mono text-xl text-white"
+        >
+          Projects
+        </h2>
         <Projects />
-      </div>
+      </section>
     </div>
   );
 }
